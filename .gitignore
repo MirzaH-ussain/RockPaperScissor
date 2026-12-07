@@ -1,0 +1,22 @@
+# Rust build artifacts
+/target/
+
+# Dependency checkouts from git
+/vendor/
+
+# Documentation build output
+/doc/
+
+# Backup files
+*.bak
+*.swp
+*~
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
